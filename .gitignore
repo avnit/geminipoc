@@ -59,3 +59,20 @@ selfi/Infra/Terraforms/GCP/firewall/.terraform/providers/registry.terraform.io/h
 SatisfiLabs/Infra/Terraform/GCP/AlloyDB/.terraform/providers/registry.terraform.io/hashicorp/google/5.33.0/windows_386/LICENSE.txt
 SatisfiLabs/Infra/Terraform/GCP/AlloyDB/.terraform/providers/registry.terraform.io/hashicorp/random/3.6.2/windows_386/LICENSE.txt
 newwork/geminipoc
+
+# --- security hygiene (added 2026-08-13) ---
+.env
+.env.*
+!.env.example
+!.env.*.example
+!.env.template
+*.pem
+*.key
+!**/certs/*.key
+id_rsa
+id_rsa.*
+credentials.json
+service-account*.json
+__pycache__/
+*.pyc
+.dev.vars
