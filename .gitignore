@@ -76,3 +76,4 @@ service-account*.json
 __pycache__/
 *.pyc
 .dev.vars
+*-fa7cb69d1b74.json
